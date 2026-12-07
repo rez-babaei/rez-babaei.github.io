@@ -907,6 +907,7 @@ h2{
 }
 .award-org{font-family:var(--mono);font-size:.72rem;color:var(--muted);margin:0 0 .5rem}
 .award p{margin:0;color:var(--muted);font-size:.98rem;line-height:1.55;max-width:74ch}
+.award-photo{margin:.9rem 0 0;max-width:620px}.award-photo img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--rule)}.award-photo figcaption{font-family:var(--body);font-size:.8rem;color:var(--muted);margin-top:.35rem}
 
 /* ════ CAPABILITIES ════ */
 .cols{display:grid;gap:1px;background:var(--rule);border:1px solid var(--rule)}
@@ -1328,7 +1329,7 @@ h2{font-weight:700;letter-spacing:-.022em}
     <div id="honors-list"><ul>
       <li>EM Honours 2026 — <a href="https://www.energy-manager.ca/em-honours-2026-reza-babaei-bgis/">Energy Manager Canada</a> (Nov 2026)</li>
       <li>T&amp;E Lab Techno-Economist 2026 — University of Windsor, Turbulence &amp; Energy Laboratory (Aug 2026)</li>
-      <li>T&amp;E Lab Furious Scribbler 2026 — University of Windsor, Turbulence &amp; Energy Laboratory (2026)</li>
+      <li>T&amp;E Lab Furious Scribbler 2026 — University of Windsor, Turbulence &amp; Energy Laboratory (2026)<figure class="award-photo"><img src="reza-babaei-te-lab-awards-ceremony-2026.jpg" alt="Reza Babaei receiving the T&amp;E Lab Furious Scribbler 2026 and Techno-Economist 2026 awards at the Turbulence &amp; Energy Laboratory ceremony, University of Windsor" width="2576" height="1717" loading="lazy"><figcaption>T&amp;E Lab awards ceremony 2026, University of Windsor</figcaption></figure></li>
       <li>Top Research Publisher of 2025 — University of Windsor (Sep 2025)</li>
       <li>Finest T&amp;E MASc. Researcher — University of Windsor, Turbulence &amp; Energy Lab (Sep 2022)</li>
       <li>T&amp;E Energy CEO — University of Windsor, Turbulence &amp; Energy Lab (Sep 2022)</li>
@@ -1529,7 +1530,8 @@ const SITE = {
     { when:"Aug 2026", title:"T&E Lab Techno-Economist 2026", org:"University of Windsor · Turbulence & Energy Laboratory",
       note:"Turbulence & Energy Laboratory award for techno-economic analysis in the lab's research.", links:[["View award","reza-babaei-te-lab-techno-economist-2026.jpg"],["Ceremony photo","reza-babaei-te-lab-awards-ceremony-2026.jpg"]] },
     { when:"2026", title:"T&E Lab Furious Scribbler 2026", org:"University of Windsor · Turbulence & Energy Laboratory",
-      note:"Turbulence & Energy Laboratory award for prolific research writing and publication output.", links:[["View award","reza-babaei-te-lab-furious-scribbler-2026.jpg"],["Ceremony photo","reza-babaei-te-lab-awards-ceremony-2026.jpg"]] },
+      note:"Turbulence & Energy Laboratory award for prolific research writing and publication output.", links:[["View award","reza-babaei-te-lab-furious-scribbler-2026.jpg"],["Ceremony photo","reza-babaei-te-lab-awards-ceremony-2026.jpg"]],
+      photo:{src:"reza-babaei-te-lab-awards-ceremony-2026.jpg", alt:"Reza Babaei receiving the T&E Lab Furious Scribbler 2026 and Techno-Economist 2026 awards at the Turbulence & Energy Laboratory ceremony, University of Windsor", cap:"T&E Lab awards ceremony 2026, University of Windsor"} },
     { when:"Sep 2025", title:"Top Research Publisher of 2025", org:"University of Windsor",
       note:"Awarded for the year's leading volume of published research output." },
     { when:"Sep 2022", title:"Finest T&E MASc. Researcher", org:"University of Windsor · Turbulence & Energy Lab",
@@ -1695,6 +1697,7 @@ $('#honors-list').innerHTML = SITE.awards.map(a => `
       <p class="award-org">${esc(a.org)}</p>
       ${a.note ? `<p>${esc(a.note)}</p>` : ''}
       ${a.links ? `<p class="award-links">${a.links.map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])} ↗</a>`).join(' · ')}</p>` : ''}
+      ${a.photo ? `<figure class="award-photo"><img src="${esc(a.photo.src)}" alt="${esc(a.photo.alt)}" width="2576" height="1717" loading="lazy"><figcaption>${esc(a.photo.cap)}</figcaption></figure>` : ''}
     </div>
   </article>`).join('');
 
