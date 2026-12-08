@@ -1329,7 +1329,7 @@ h2{font-weight:700;letter-spacing:-.022em}
     <div id="honors-list"><ul>
       <li>EM Honours 2026 — <a href="https://www.energy-manager.ca/em-honours-2026-reza-babaei-bgis/">Energy Manager Canada</a> (Nov 2026)</li>
       <li>T&amp;E Lab Techno-Economist 2026 — University of Windsor, Turbulence &amp; Energy Laboratory (Aug 2026)</li>
-      <li>T&amp;E Lab Furious Scribbler 2026 — University of Windsor, Turbulence &amp; Energy Laboratory (2026)<figure class="award-photo"><img src="reza-babaei-te-lab-awards-ceremony-2026.jpg" alt="Reza Babaei receiving the T&amp;E Lab Furious Scribbler 2026 and Techno-Economist 2026 awards at the Turbulence &amp; Energy Laboratory ceremony, University of Windsor" width="2048" height="1365" loading="lazy"><figcaption>T&amp;E Lab awards ceremony 2026, University of Windsor</figcaption></figure></li>
+      <li>T&amp;E Lab Furious Scribbler 2026 — University of Windsor, Turbulence &amp; Energy Laboratory (2026)<figure class="award-photo"><img src="reza-babaei-te-lab-awards-ceremony-2026.jpg" alt="Reza Babaei receiving the T&amp;E Lab Furious Scribbler 2026 and Techno-Economist 2026 awards at the Turbulence &amp; Energy Laboratory ceremony, University of Windsor" width="1536" height="1024" loading="lazy"><figcaption>T&amp;E Lab awards ceremony 2026, University of Windsor</figcaption></figure></li>
       <li>Top Research Publisher of 2025 — University of Windsor (Sep 2025)</li>
       <li>Finest T&amp;E MASc. Researcher — University of Windsor, Turbulence &amp; Energy Lab (Sep 2022)</li>
       <li>T&amp;E Energy CEO — University of Windsor, Turbulence &amp; Energy Lab (Sep 2022)</li>
@@ -1697,7 +1697,7 @@ $('#honors-list').innerHTML = SITE.awards.map(a => `
       <p class="award-org">${esc(a.org)}</p>
       ${a.note ? `<p>${esc(a.note)}</p>` : ''}
       ${a.links ? `<p class="award-links">${a.links.map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener">${esc(l[0])} ↗</a>`).join(' · ')}</p>` : ''}
-      ${a.photo ? `<figure class="award-photo"><img src="${esc(a.photo.src)}" alt="${esc(a.photo.alt)}" width="2048" height="1365" loading="lazy"><figcaption>${esc(a.photo.cap)}</figcaption></figure>` : ''}
+      ${a.photo ? `<figure class="award-photo"><img src="${esc(a.photo.src)}" alt="${esc(a.photo.alt)}" width="1536" height="1024" loading="lazy"><figcaption>${esc(a.photo.cap)}</figcaption></figure>` : ''}
     </div>
   </article>`).join('');
 
