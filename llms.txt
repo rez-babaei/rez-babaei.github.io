@@ -57,3 +57,10 @@
 - [Study of intensification of the heat transfer in helically coiled tube heat exchangers via coiled wire inserts](https://doi.org/10.1016/j.ijthermalsci.2019.03.029) (2019)
 - [Small modular reactor integration for sustainable greenhouse energy: a case study of Sun Parlour Complex](https://doi.org/10.2139/ssrn.6993641) (2026)
 - [A comprehensive approach to renewable microgrid planning: energy modeling, optimization, and verified efficiency measures](https://doi.org/10.2139/ssrn.6579316) (2026)
+
+## Research areas
+- [Research overview](https://rez-babaei.github.io/research.html)
+- [Hydrogen research: blending, green fertilizer, hydrogen ships](https://rez-babaei.github.io/hydrogen-research.html)
+- [Renewable microgrids and off-grid energy (Pelee Island and islands)](https://rez-babaei.github.io/renewable-microgrids-research.html)
+- [Solar PV tracking techno-economics](https://rez-babaei.github.io/solar-pv-tracking-research.html)
+- [Maritime decarbonization: battery-electric and hydrogen container ships](https://rez-babaei.github.io/maritime-decarbonization-research.html)
