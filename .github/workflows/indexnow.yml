@@ -1,0 +1,27 @@
+name: Ping search engines (IndexNow)
+on:
+  push:
+    branches: [main]
+    paths: ["**.html", "sitemap.xml", "llms.txt"]
+  schedule:
+    - cron: "41 7 * * 4"   # weekly, Thursday 07:41 UTC
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          urls = re.findall(r"<loc>(https://rez-babaei\.github\.io/[^<]*?\.html|https://rez-babaei\.github\.io/)</loc>",
+                            open("sitemap.xml", encoding="utf-8").read())
+          body = json.dumps({"host": "rez-babaei.github.io",
+                             "key": "277315093d76878e7a8df72754aa6166",
+                             "keyLocation": "https://rez-babaei.github.io/277315093d76878e7a8df72754aa6166.txt",
+                             "urlList": urls}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          print(len(urls), "URLs →", urllib.request.urlopen(req, timeout=60).status)
+          PY
