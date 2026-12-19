@@ -18,6 +18,11 @@
 - [Home](https://rez-babaei.github.io/): profile, experience, credentials, awards, publications and contact
 - [About](https://rez-babaei.github.io/about.html): biography of Reza Babaei
 - [Publications](https://rez-babaei.github.io/publications.html): peer-reviewed publications with DOIs
+- [Research](https://rez-babaei.github.io/research.html): overview of research areas: renewable hydrogen, hybrid renewable microgrids, solar PV tracking and maritime decarbonization
+- [Hydrogen research](https://rez-babaei.github.io/hydrogen-research.html): hydrogen blending in Canadian gas networks, electrolysis vs methane plasmalysis for green fertilizer, hydrogen island microgrids and hydrogen-powered container ships
+- [Renewable microgrid research](https://rez-babaei.github.io/renewable-microgrids-research.html): renewable hybrid microgrids and off-grid energy, Pelee Island case studies, energy–water–heat integration, dispatch strategies and battery technologies
+- [Solar PV tracking research](https://rez-babaei.github.io/solar-pv-tracking-research.html): techno-economic comparison of horizontal, vertical and dual-axis PV trackers, with case studies on Pelee Island, Canada and South Africa
+- [Maritime decarbonization research](https://rez-babaei.github.io/maritime-decarbonization-research.html): battery-electric container ships at the Port of Los Angeles and hydrogen-powered container ships
 
 ## Profiles
 
