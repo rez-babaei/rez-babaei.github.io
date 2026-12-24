@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://rez-babaei.github.io/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://rez-babaei.github.io/reza-babaei-energy-engineer-research-scientist-toronto.jpg</image:loc></image:image>
     <image:image><image:loc>https://rez-babaei.github.io/reza-babaei-energy-engineer-toronto.jpg</image:loc></image:image>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-a-microgrid-across-its-best-and-worst-weeks.webp</image:loc></image:image>
@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://rez-babaei.github.io/hydrogen-research.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-blending-renewable-hydrogen-into-existing-gas-networks.webp</image:loc></image:image>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-the-cost-optimal-point-for-20-hydrogen-injection.webp</image:loc></image:image>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-why-a-longer-hydrogen-project-gets-cheaper-per-kilogram.webp</image:loc></image:image>
@@ -48,19 +48,19 @@
   </url>
   <url>
     <loc>https://rez-babaei.github.io/renewable-microgrids-research.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-a-microgrid-across-its-best-and-worst-weeks.webp</image:loc></image:image>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-how-sensitive-lifetime-cost-is-to-getting-load-wrong.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://rez-babaei.github.io/solar-pv-tracking-research.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-four-ways-to-point-a-solar-panel-at-the-sun.webp</image:loc></image:image>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-which-pv-tracker-survives-a-capital-cost-shock.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://rez-babaei.github.io/maritime-decarbonization-research.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image><image:loc>https://rez-babaei.github.io/figures/reza-babaei-where-a-hydrogen-powered-container-ship-becomes-viable.webp</image:loc></image:image>
   </url>
 </urlset>
